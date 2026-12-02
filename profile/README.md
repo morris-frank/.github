@@ -102,6 +102,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Obsidian plugin to preview and compile Typst, and export Markdown notes to PDF through a Typst template</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/vault-organizer/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/vault-organizer"><b>vault-organizer</b></a></td>
+<td>organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/wordmark/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/wordmark"><b>wordmark</b></a></td>
 <td>type a word and flip through all 1,342 TAAG fonts in the terminal, recoloured from your own palette</td>
