@@ -82,11 +82,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>macOS Quick Look previews for PMTiles, GeoTIFF, and GeoJSON</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/raycast-api-keys/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/raycast-api-keys"><b>raycast-api-keys</b></a></td>
-<td>Raycast commands that mint a new OpenRouter API key and copy it to the clipboard; opens the Anthropic Console for Claude keys</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/tg/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/tg"><b>tg</b></a></td>
 <td>post a message, file or audio to Telegram from the shell</td>
