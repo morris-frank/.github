@@ -14,22 +14,22 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-agent-plugin-template-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/agent-plugin-template"><b>agent-plugin-template</b></a></td>
-<td>canonical marketplace template for Claude, Codex and Cursor plugins from one repository</td>
+<td>canonical marketplace template for Claude, Codex, and Cursor plugins from one repository</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-aiusage-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/aiusage"><b>aiusage</b></a></td>
-<td>ccusage extended with API billing fetches and report generation</td>
+<td>ccusage for the platforms: LLM API spend by account, key, model and workspace, from the OpenRouter, OpenAI and Claude billing APIs</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-ask-maurice-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/ask-maurice"><b>ask-maurice</b></a></td>
-<td>Maurice doppelgänger for company Slack responding in voice and knowledge</td>
+<td>Slack doppelgänger that answers in Maurice's voice, grounded in a shared team vault</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-chrome-time-clock-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/chrome-time-clock"><b>chrome-time-clock</b></a></td>
-<td>infer working hours from Chrome history; retrospective plot</td>
+<td>infer workday start and end from Chrome, Chromium or Brave history, then plot or merge the hours</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-dash-prometheus-128.png" width="40" alt=""></td>
@@ -37,29 +37,74 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Prometheus metrics for Plotly Dash callbacks: how often each one runs, and how long it takes</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/git-auto-commit/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/git-auto-commit"><b>git-auto-commit</b></a></td>
+<td>commit with a Conventional Commit message written by llm from the staged diff</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/git-prune/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/git-prune"><b>git-prune</b></a></td>
+<td>prune local branches and worktrees whose pull requests are merged or closed</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="https://github.com/morris-frank/launchpad-status-grid"><b>launchpad-status-grid</b></a></td>
+<td>Novation Launchpad status grid: pads show mario worker board state and live audio</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="https://github.com/morris-frank/maurice-tools"><b>maurice-tools</b></a></td>
+<td>macOS audio transcription CLI with Finder Quick Actions, using OpenAI's transcription API</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/nblm/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/nblm"><b>nblm</b></a></td>
+<td>NotebookLM notebooks from every account in one TUI; sources in, audio overview out</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-notion-slides-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/notion-slides"><b>notion-slides</b></a></td>
-<td>converts Notion-style Markdown into themed PowerPoint decks</td>
+<td>convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-notion-sync-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/notion-sync"><b>notion-sync</b></a></td>
-<td>opinionated two-way sync between opted-in Obsidian notes and one Notion data source</td>
+<td>Obsidian plugin for opinionated two-way sync between opted-in notes and one Notion data source</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/pyVRT/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/pyVRT"><b>pyVRT</b></a></td>
+<td>interpolates point soil samples over field polygons into prediction rasters and management zones, with an optional PDF field report</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-qlgis-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/QLGIS"><b>QLGIS</b></a></td>
-<td>macOS Quick Look previews for PMTiles, GeoTIFF and GeoJSON</td>
+<td>macOS Quick Look previews for PMTiles, GeoTIFF, and GeoJSON</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/raycast-api-keys/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/raycast-api-keys"><b>raycast-api-keys</b></a></td>
+<td>Raycast commands that mint a new OpenRouter API key and copy it to the clipboard; opens the Anthropic Console for Claude keys</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/tg/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/tg"><b>tg</b></a></td>
+<td>post a message, file or audio to Telegram from the shell</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/timers/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/timers"><b>timers</b></a></td>
+<td>your launchd agents and crontab in one fzf list; timings typed in plain words</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-typst-studio-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/typst-studio"><b>typst-studio</b></a></td>
-<td>edit and preview Typst files in Obsidian, and export Markdown notes to PDF through a Typst template</td>
+<td>Obsidian plugin to preview and compile Typst, and export Markdown notes to PDF through a Typst template</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-wordmark-128.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/wordmark"><b>wordmark</b></a></td>
-<td>live render for terminal ASCII art wordmarks</td>
+<td>type a word and flip through all 1,342 TAAG fonts in the terminal, recoloured from your own palette</td>
 </tr>
 </table>
 
@@ -69,7 +114,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-abrazodelmigrante.svg" width="40" alt=""></td>
 <td><a href="https://abrazodelmigrante.com"><b>Abrazo del migrante</b></a></td>
-<td>promotional site for a Tango group with non-CMS CMS</td>
+<td>editable multilingual site for a milonga in Buenos Aires: Astro, Sveltia CMS, Cloudflare Pages</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-ackersyndikat-128.png" width="40" alt=""></td>
@@ -84,16 +129,21 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-dna-128.png" width="40" alt=""></td>
 <td><a href="https://dna.maurice-frank.com/"><b>dna</b></a></td>
-<td>a genome unfurling itself exactly once, base by base; live at 30 bases per second</td>
+<td>a genome, unfurling itself exactly once. Base by base</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-saraikeestra-128.png" width="40" alt=""></td>
 <td><a href="https://sarai-keestra.com"><b>sarai-keestra.com</b></a></td>
-<td>Sarai Keestra's personal website</td>
+<td>personal site of Sarai Keestra, medical researcher at Amsterdam UMC</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/brand/icon/icon-terrikus-128.png" width="40" alt=""></td>
 <td><a href="https://terrikus.com/"><b>Terrikus</b></a></td>
-<td>a playable soil science textbook: one valley, six scales, experiments instead of pages</td>
+<td>a playable soil science textbook: one river valley, six nested scales, fifteen chapters you play as experiments. English and German</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/trial-results-tracker/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://trial-results-tracker.vercel.app"><b>trial-results-tracker</b></a></td>
+<td>tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
 </tr>
 </table>
