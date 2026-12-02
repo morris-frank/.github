@@ -18,7 +18,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/aiusage/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/aiusage"><b>aiusage</b></a></td>
+<td><a href="https://maurice-frank.com/usage/"><b>aiusage</b></a></td>
 <td>ccusage for the platforms: LLM API spend by account, key, model and workspace, from the OpenRouter, OpenAI and Claude billing APIs</td>
 </tr>
 <tr>
@@ -28,8 +28,8 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-annotate/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/chrome-annotate"><b>chrome-annotate</b></a></td>
-<td>bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent · <a href="https://maurice-frank.com/chrome-annotate/">install</a></td>
+<td><a href="https://maurice-frank.com/chrome-annotate/"><b>chrome-annotate</b></a></td>
+<td>bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-time-clock/main/icons/icon.png" width="40" alt=""></td>
@@ -130,6 +130,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td><img src="https://raw.githubusercontent.com/morris-frank/dna/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://dna.maurice-frank.com/"><b>dna</b></a></td>
 <td>a genome, unfurling itself exactly once. Base by base</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/drift.png" width="40" alt=""></td>
+<td><a href="https://maurice-frank.com/drift/"><b>Drift</b></a></td>
+<td>an endless downtempo generator, synthesised in the browser and playable from a Novation Launchpad</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/saraikeestra.com/main/icons/icon.png" width="40" alt=""></td>
