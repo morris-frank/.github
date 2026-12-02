@@ -29,7 +29,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-annotate/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/chrome-annotate"><b>chrome-annotate</b></a></td>
-<td>bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
+<td>bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent · <a href="https://maurice-frank.com/chrome-annotate/">install</a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-time-clock/main/icons/icon.png" width="40" alt=""></td>
