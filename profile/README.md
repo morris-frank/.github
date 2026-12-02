@@ -52,11 +52,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Novation Launchpad status grid: pads show mario worker board state and live audio</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-tools/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/maurice-tools"><b>maurice-tools</b></a></td>
-<td>macOS audio transcription CLI with Finder Quick Actions, using OpenAI's transcription API</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/nblm/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/nblm"><b>nblm</b></a></td>
 <td>NotebookLM notebooks from every account in one TUI; sources in, audio overview out</td>
