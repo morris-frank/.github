@@ -72,6 +72,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Obsidian plugin for opinionated two-way sync between opted-in notes and one Notion data source</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/outlook-markdown/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://outlook-markdown.maurice-frank.workers.dev"><b>outlook-markdown</b></a></td>
+<td>Outlook add-in that copies the open mail to the clipboard as Markdown: headers, body and attachment names</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/pyVRT/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/pyVRT"><b>pyVRT</b></a></td>
 <td>interpolates point soil samples over field polygons into prediction rasters and management zones, with an optional PDF field report</td>
