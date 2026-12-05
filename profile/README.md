@@ -67,11 +67,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/notion-sync/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/notion-sync"><b>notion-sync</b></a></td>
-<td>Obsidian plugin for opinionated two-way sync between opted-in notes and one Notion data source</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/outlook-markdown/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://outlook-markdown.maurice-frank.workers.dev"><b>outlook-markdown</b></a></td>
 <td>Outlook add-in that copies the open mail to the clipboard as Markdown: headers, body and attachment names</td>
@@ -95,11 +90,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td><img src="https://raw.githubusercontent.com/morris-frank/timers/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/timers"><b>timers</b></a></td>
 <td>your launchd agents and crontab in one fzf list; timings typed in plain words</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/typst-studio/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/typst-studio"><b>typst-studio</b></a></td>
-<td>Obsidian plugin to preview and compile Typst, and export Markdown notes to PDF through a Typst template</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/vault-organizer/main/icons/icon.png" width="40" alt=""></td>

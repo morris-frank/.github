@@ -42,19 +42,9 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>converts Notion-style Markdown into themed PowerPoint decks</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/notion-sync/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/notion-sync"><b>notion-sync</b></a></td>
-<td>opinionated two-way sync between opted-in Obsidian notes and one Notion data source</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/QLGIS/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/QLGIS"><b>QLGIS</b></a></td>
 <td>macOS Quick Look previews for PMTiles, GeoTIFF and GeoJSON</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/typst-studio/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/typst-studio"><b>typst-studio</b></a></td>
-<td>edit and preview Typst files in Obsidian, and export Markdown notes to PDF through a Typst template</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/wordmark/main/icons/icon.png" width="40" alt=""></td>
