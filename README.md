@@ -42,6 +42,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>converts Notion-style Markdown into themed PowerPoint decks</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/obsidian-plugins/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/obsidian-plugins"><b>obsidian-plugins</b></a></td>
+<td>my Obsidian plugins: copy-github-link, copy-markdown, html-view, typst-studio and notion-sync</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/QLGIS/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/QLGIS"><b>QLGIS</b></a></td>
 <td>macOS Quick Look previews for PMTiles, GeoTIFF and GeoJSON</td>
