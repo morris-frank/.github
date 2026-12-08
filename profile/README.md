@@ -8,51 +8,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 
 <br clear="right">
 
-**websites**
-
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/abrazodelmigrante.svg" width="40" alt=""></td>
-<td><a href="https://abrazodelmigrante.com"><b>Abrazo del migrante</b></a></td>
-<td>editable multilingual site for a milonga in Buenos Aires: Astro, Sveltia CMS, Cloudflare Pages</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/ackersyndikat.png" width="40" alt=""></td>
-<td><a href="https://ackersyndikat.org"><b>Ackersyndikat</b></a></td>
-<td>web presence for a decentralized solidarity network securing land commons for farming</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/collegium-academicum.png" width="40" alt=""></td>
-<td><a href="https://collegiumacademicum.de"><b>Collegium Academicum</b></a></td>
-<td>website for student housing project in Heidelberg</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/dna/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://dna.maurice-frank.com/"><b>dna</b></a></td>
-<td>a genome, unfurling itself exactly once. Base by base</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/drift.png" width="40" alt=""></td>
-<td><a href="https://maurice-frank.com/drift/"><b>Drift</b></a></td>
-<td>an endless downtempo generator, synthesised in the browser and playable from a Novation Launchpad</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/sarai-keestra.jpg" width="40" alt=""></td>
-<td><a href="https://sarai-keestra.com"><b>sarai-keestra.com</b></a></td>
-<td>personal site of Sarai Keestra, medical researcher at Amsterdam UMC</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/terrikus/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://terrikus.com/"><b>Terrikus</b></a></td>
-<td>a playable soil science textbook: one river valley, six nested scales, fifteen chapters you play as experiments. English and German</td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/trial-results-tracker/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://trial-results-tracker.maurice-frank.workers.dev"><b>trial-results-tracker</b></a></td>
-<td>tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
-</tr>
-</table>
-
 **software**
 
 <table>
@@ -155,5 +110,50 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/vault-organizer/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/vault-organizer"><b>vault-organizer</b></a></td>
 <td>organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
+</tr>
+</table>
+
+**websites**
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/abrazodelmigrante.svg" width="40" alt=""></td>
+<td><a href="https://abrazodelmigrante.com"><b>Abrazo del migrante</b></a></td>
+<td>editable multilingual site for a milonga in Buenos Aires: Astro, Sveltia CMS, Cloudflare Pages</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/ackersyndikat.png" width="40" alt=""></td>
+<td><a href="https://ackersyndikat.org"><b>Ackersyndikat</b></a></td>
+<td>web presence for a decentralized solidarity network securing land commons for farming</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/collegium-academicum.png" width="40" alt=""></td>
+<td><a href="https://collegiumacademicum.de"><b>Collegium Academicum</b></a></td>
+<td>website for student housing project in Heidelberg</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/dna/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://dna.maurice-frank.com/"><b>dna</b></a></td>
+<td>a genome, unfurling itself exactly once. Base by base</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/drift.png" width="40" alt=""></td>
+<td><a href="https://maurice-frank.com/drift/"><b>Drift</b></a></td>
+<td>an endless downtempo generator, synthesised in the browser and playable from a Novation Launchpad</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/sarai-keestra.jpg" width="40" alt=""></td>
+<td><a href="https://sarai-keestra.com"><b>sarai-keestra.com</b></a></td>
+<td>personal site of Sarai Keestra, medical researcher at Amsterdam UMC</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/terrikus/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://terrikus.com/"><b>Terrikus</b></a></td>
+<td>a playable soil science textbook: one river valley, six nested scales, fifteen chapters you play as experiments. English and German</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/trial-results-tracker/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://trial-results-tracker.maurice-frank.workers.dev"><b>trial-results-tracker</b></a></td>
+<td>tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
 </tr>
 </table>
