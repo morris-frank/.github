@@ -48,7 +48,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/trial-results-tracker/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://trial-results-tracker.vercel.app"><b>trial-results-tracker</b></a></td>
+<td><a href="https://trial-results-tracker.maurice-frank.workers.dev"><b>trial-results-tracker</b></a></td>
 <td>tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
 </tr>
 </table>
