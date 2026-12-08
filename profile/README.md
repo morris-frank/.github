@@ -42,13 +42,13 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Prometheus metrics for Plotly Dash callbacks: how often each one runs, and how long it takes</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/git-auto-commit/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/git-auto-commit"><b>git-auto-commit</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/git-auto-commit/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/git-auto-commit"><b>git-auto-commit</b></a></td>
 <td>commit with a Conventional Commit message written by llm from the staged diff</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/git-prune/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/git-prune"><b>git-prune</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/git-prune/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/git-prune"><b>git-prune</b></a></td>
 <td>prune local branches and worktrees whose pull requests are merged or closed</td>
 </tr>
 <tr>
@@ -57,8 +57,8 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Novation Launchpad status grid: pads show mario worker board state and live audio</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/nblm/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/nblm"><b>nblm</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/nblm/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/nblm"><b>nblm</b></a></td>
 <td>NotebookLM notebooks from every account in one TUI; sources in, audio overview out</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/outlook-markdown/main/icons/icon.png" width="40" alt=""></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/outlook-markdown/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://outlook-markdown.maurice-frank.workers.dev"><b>outlook-markdown</b></a></td>
 <td>Outlook add-in that copies the open mail to the clipboard as Markdown: headers, body and attachment names</td>
 </tr>
@@ -87,18 +87,18 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>macOS Quick Look previews for PMTiles, GeoTIFF, and GeoJSON</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/tg/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/tg"><b>tg</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/tg/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/tg"><b>tg</b></a></td>
 <td>post a message, file or audio to Telegram from the shell</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/timers/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/timers"><b>timers</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/timers/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/timers"><b>timers</b></a></td>
 <td>your launchd agents and crontab in one fzf list; timings typed in plain words</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/vault-organizer/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/vault-organizer"><b>vault-organizer</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/vault-organizer/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/vault-organizer"><b>vault-organizer</b></a></td>
 <td>organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
 </tr>
 <tr>
