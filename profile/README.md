@@ -108,6 +108,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/vault-organizer"><b>vault-organizer</b></a></td>
 <td>Organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
 </tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/workhours/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/workhours"><b>workhours</b></a></td>
+<td>When your workday started and ended, read from Chrome, Brave or Chromium history; one list of days, plots on demand</td>
+</tr>
 </table>
 
 **websites**
