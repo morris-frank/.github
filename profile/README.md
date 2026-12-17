@@ -49,6 +49,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>My Obsidian plugins in one repo: copy-github-link, copy-markdown, html-view, typst-studio (Typst editing, preview and PDF export) and notion-sync (two-way sync with a Notion data source)</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/open-bodem-index/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/open-bodem-index"><b>open-bodem-index</b></a></td>
+<td>A dependency-free Python port of the Open Bodem Index, the Dutch soil health assessment framework</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/pyVRT/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/pyVRT"><b>pyVRT</b></a></td>
 <td>Interpolates point soil samples over field polygons into prediction rasters and management zones, with an optional PDF field report</td>
