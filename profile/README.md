@@ -8,13 +8,15 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 
 <br clear="right">
 
+<!-- projects:start -->
+
 **software**
 
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/agent-plugin-template/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/agent-plugin-template"><b>agent-plugin-template</b></a></td>
-<td>canonical marketplace template for Claude, Codex, and Cursor plugins from one repository</td>
+<td>Canonical marketplace template for Claude, Codex, and Cursor plugins from one repository</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/aiusage/main/icons/icon.png" width="40" alt=""></td>
@@ -29,12 +31,12 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-annotate/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://maurice-frank.com/chrome-annotate/"><b>chrome-annotate</b></a></td>
-<td>bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
+<td>Bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-time-clock/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/chrome-time-clock"><b>chrome-time-clock</b></a></td>
-<td>infer workday start and end from Chrome, Chromium or Brave history, then plot or merge the hours</td>
+<td>Infer workday start and end from Chrome, Chromium or Brave history, then plot or merge the hours</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/dash-prometheus/main/icons/icon.png" width="40" alt=""></td>
@@ -49,17 +51,17 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/notion-slides/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/notion-slides"><b>notion-slides</b></a></td>
-<td>convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
+<td>Convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/obsidian-plugins/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/obsidian-plugins"><b>obsidian-plugins</b></a></td>
-<td>my Obsidian plugins: copy-github-link, copy-markdown, html-view, typst-studio and notion-sync</td>
+<td>My Obsidian plugins in one repo: copy-github-link, copy-markdown, html-view, typst-studio (Typst editing, preview and PDF export) and notion-sync (two-way sync with a Notion data source)</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/pyVRT/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/pyVRT"><b>pyVRT</b></a></td>
-<td>interpolates point soil samples over field polygons into prediction rasters and management zones, with an optional PDF field report</td>
+<td>Interpolates point soil samples over field polygons into prediction rasters and management zones, with an optional PDF field report</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/QLGIS/main/icons/icon.png" width="40" alt=""></td>
@@ -69,7 +71,7 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/wordmark/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/wordmark"><b>wordmark</b></a></td>
-<td>type a word and flip through all 1,342 TAAG fonts in the terminal, recoloured from your own palette</td>
+<td>Type a word and flip through all 1,342 TAAG fonts in the terminal, recoloured from your own palette</td>
 </tr>
 </table>
 
@@ -79,12 +81,12 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/git-auto-commit/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/git-auto-commit"><b>git-auto-commit</b></a></td>
-<td>commit with a Conventional Commit message written by llm from the staged diff</td>
+<td>Commit with a Conventional Commit message written by llm from the staged diff</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/git-prune/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/git-prune"><b>git-prune</b></a></td>
-<td>prune local branches and worktrees whose pull requests are merged or closed</td>
+<td>Prune local branches and worktrees whose pull requests are merged or closed</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/nblm/icons/icon.png" width="40" alt=""></td>
@@ -99,17 +101,17 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/tg/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/tg"><b>tg</b></a></td>
-<td>post a message, file or audio to Telegram from the shell</td>
+<td>Post a message, file or audio to Telegram from the shell</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/timers/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/timers"><b>timers</b></a></td>
-<td>your launchd agents and crontab in one fzf list; timings typed in plain words</td>
+<td>Your launchd agents and crontab in one fzf list; timings typed in plain words</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/vault-organizer/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/vault-organizer"><b>vault-organizer</b></a></td>
-<td>organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
+<td>Organize Bitwarden or Vaultwarden items from a catalog you review before an agent sees it</td>
 </tr>
 </table>
 
@@ -119,41 +121,43 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/abrazodelmigrante.svg" width="40" alt=""></td>
 <td><a href="https://abrazodelmigrante.com"><b>Abrazo del migrante</b></a></td>
-<td>editable multilingual site for a milonga in Buenos Aires: Astro, Sveltia CMS, Cloudflare Pages</td>
+<td>Editable multilingual site for a milonga in Buenos Aires: Astro, Sveltia CMS, Cloudflare Pages</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/ackersyndikat.png" width="40" alt=""></td>
 <td><a href="https://ackersyndikat.org"><b>Ackersyndikat</b></a></td>
-<td>web presence for a decentralized solidarity network securing land commons for farming</td>
+<td>Web presence for a decentralized solidarity network securing land commons for farming</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/collegium-academicum.png" width="40" alt=""></td>
 <td><a href="https://collegiumacademicum.de"><b>Collegium Academicum</b></a></td>
-<td>website for student housing project in Heidelberg</td>
+<td>Website for student housing project in Heidelberg</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/dna/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://dna.maurice-frank.com/"><b>dna</b></a></td>
-<td>a genome, unfurling itself exactly once. Base by base</td>
+<td>A genome, unfurling itself exactly once. Base by base</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/drift.png" width="40" alt=""></td>
 <td><a href="https://maurice-frank.com/drift/"><b>Drift</b></a></td>
-<td>an endless downtempo generator, synthesised in the browser and playable from a Novation Launchpad</td>
+<td>An endless downtempo generator, synthesised in the browser and playable from a Novation Launchpad</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/maurice-frank.com/main/assets/icons/sarai-keestra.jpg" width="40" alt=""></td>
 <td><a href="https://sarai-keestra.com"><b>sarai-keestra.com</b></a></td>
-<td>personal site of Sarai Keestra, medical researcher at Amsterdam UMC</td>
+<td>Personal site of Sarai Keestra, medical researcher at Amsterdam UMC</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/terrikus/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://terrikus.com/"><b>Terrikus</b></a></td>
-<td>a playable soil science textbook: one river valley, six nested scales, fifteen chapters you play as experiments. English and German</td>
+<td>A playable soil science textbook: one river valley, six nested scales, fifteen chapters you play as experiments. English and German</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/trial-results-tracker/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://trial-results-tracker.maurice-frank.workers.dev"><b>trial-results-tracker</b></a></td>
-<td>tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
+<td>Tracks whether clinical trials post their results, against the WHO 12-month standard rather than only the law</td>
 </tr>
 </table>
+
+<!-- projects:end -->
