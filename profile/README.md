@@ -44,11 +44,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Novation Launchpad status grid: pads show mario worker board state and live audio</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/notion-slides/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/rig/tree/main/tools/notion-slides"><b>notion-slides</b></a></td>
-<td>Convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/obsidian-plugins/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/obsidian-plugins"><b>obsidian-plugins</b></a></td>
 <td>My Obsidian plugins in one repo: copy-github-link, copy-markdown, html-view, typst-studio (Typst editing, preview and PDF export) and notion-sync (two-way sync with a Notion data source)</td>
@@ -87,6 +82,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/nblm/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/rig/tree/main/tools/nblm"><b>nblm</b></a></td>
 <td>NotebookLM notebooks from every account in one TUI; sources in, audio overview out</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/notion-slides/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/notion-slides"><b>notion-slides</b></a></td>
+<td>Convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/outlook-markdown/icons/icon.png" width="40" alt=""></td>
