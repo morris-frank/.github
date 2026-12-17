@@ -34,11 +34,6 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/chrome-time-clock/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/chrome-time-clock"><b>chrome-time-clock</b></a></td>
-<td>Infer workday start and end from Chrome, Chromium or Brave history, then plot or merge the hours</td>
-</tr>
-<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/dash-prometheus/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://github.com/morris-frank/dash-prometheus"><b>dash-prometheus</b></a></td>
 <td>Prometheus metrics for Plotly Dash callbacks: how often each one runs, and how long it takes</td>
@@ -49,8 +44,8 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Novation Launchpad status grid: pads show mario worker board state and live audio</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/morris-frank/notion-slides/main/icons/icon.png" width="40" alt=""></td>
-<td><a href="https://github.com/morris-frank/notion-slides"><b>notion-slides</b></a></td>
+<td><img src="https://raw.githubusercontent.com/morris-frank/rig/main/tools/notion-slides/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/rig/tree/main/tools/notion-slides"><b>notion-slides</b></a></td>
 <td>Convert Notion-style Markdown into a themed PowerPoint deck: titles, bullets, code, math, callouts, images</td>
 </tr>
 <tr>
