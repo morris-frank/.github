@@ -29,6 +29,11 @@ Please find me on LinkedIn for a more detailed description of my full work exper
 <td>Slack doppelgänger that answers in Maurice's voice, grounded in a shared team vault</td>
 </tr>
 <tr>
+<td><img src="https://raw.githubusercontent.com/morris-frank/cappy/main/icons/icon.png" width="40" alt=""></td>
+<td><a href="https://github.com/morris-frank/cappy"><b>cappy</b></a></td>
+<td>Captures meetings, messages and agent sessions into one searchable corpus, and runs an agent work loop over it</td>
+</tr>
+<tr>
 <td><img src="https://raw.githubusercontent.com/morris-frank/chrome-annotate/main/icons/icon.png" width="40" alt=""></td>
 <td><a href="https://maurice-frank.com/chrome-annotate/"><b>chrome-annotate</b></a></td>
 <td>Bookmarklet to click elements on any web page, attach notes and copy them as Markdown for an issue or an agent</td>
